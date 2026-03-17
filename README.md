@@ -40,7 +40,7 @@ Text Editor App is a lightweight, user-friendly web application that provides es
 1. **Clone or download the project**
 
    ```bash
-   cd "Exercise1-TextEditor"
+   cd "Text-Editor-Learning-React"
    ```
 
 2. **Install dependencies**
